@@ -1,0 +1,70 @@
+# Portable ComfyUI runtime (downloaded/extracted locally)
+ComfyUI_windows_portable/
+
+# Local models and generated outputs (preserve directory placeholders)
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Model weights and checkpoints
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs, temp files, and local env
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+!.env.example
+
+# Windows / macOS / Linux OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
